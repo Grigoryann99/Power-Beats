@@ -1,0 +1,11 @@
+[package]
+name = "powerbeats-cache-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+powerbeats-timeline = { path = "../timeline" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+thiserror = { workspace = true }

@@ -1,0 +1,11 @@
+[package]
+name = "powerbeats-audio-dsp"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+powerbeats-timeline = { path = "../timeline" }
+powerbeats-keyframes = { path = "../keyframes" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

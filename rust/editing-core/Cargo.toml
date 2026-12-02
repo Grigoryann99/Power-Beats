@@ -1,0 +1,14 @@
+[package]
+name = "powerbeats-editing-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+powerbeats-timeline = { path = "../timeline" }
+powerbeats-keyframes = { path = "../keyframes" }
+powerbeats-time-remapping = { path = "../time-remapping" }
+powerbeats-audio-dsp = { path = "../audio-dsp" }
+powerbeats-cache-engine = { path = "../cache-engine" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
