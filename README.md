@@ -1,5 +1,5 @@
 # PowerBeats
-## Screenshots
+
 <img width="1024" height="1536" alt="1PRESENT FOTO" src="https://github.com/user-attachments/assets/ebb09b92-666a-474c-adcb-174de5ad55fc" />
 <img width="1024" height="1536" alt="3PRESENT FOTO" src="https://github.com/user-attachments/assets/2efc9208-7cb9-442e-b6a3-cbf4f42c56da" />
 <img width="1024" height="1536" alt="2PRESENT FOTO" src="https://github.com/user-attachments/assets/283b01cb-e016-4cfa-8230-1aa685778053" />
